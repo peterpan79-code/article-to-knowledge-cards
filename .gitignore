@@ -1,0 +1,12 @@
+# WorkBuddy internal project data
+.workbuddy/
+
+# Local task screenshot / non-public artifacts
+1.png
+
+# Temporary and OS files
+*.tmp
+*.log
+~$*
+.DS_Store
+Thumbs.db
